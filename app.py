@@ -103,7 +103,7 @@ def dataJson():
     return render_template("dataJson.html", contenu=contenu)
 
 
-# Ici on lance le serveur Web Flask en mode debug sur le port 5000 (vu dans les slides 91 et 137)
-#on lance le serveur dans le slide 91 et 137
+
+# on lance le serveur dans le slide 91 et 137
 if __name__ == '__main__':
     app.run(debug=True)
