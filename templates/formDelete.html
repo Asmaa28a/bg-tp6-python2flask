@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>doc</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+    <div id="form_container">
+
+        <!-- le form envoi l id a ce route avec la methode post dans le slide 121 et 131 -->
+         
+        <form action="/deletePerson" method="POST">
+
+            <div class="form-group">
+                <label class="form_label">ID:</label>
+                <input type="number" id="form_id" name="id" class="form_field" required>
+            </div>
+
+            <input type="submit" class="btn-del" value="Supprimer">
+        </form>
+
+        <!--btn annuler est un auter form avec action vide et mehtode get dans le slide 121 et 122 -->
+
+        <form action="/" method="GET">
+            <input type="submit" class="btn-cancel" value="Annuler">
+        </form>
+
+    </div>
+
+</body>
+</html>
